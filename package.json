@@ -36,5 +36,8 @@
   "devDependencies": {
     "playwright": "1.66.0"
   },
-  "sideEffects": true
+  "sideEffects": true,
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
 }
