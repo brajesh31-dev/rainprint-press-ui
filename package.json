@@ -1,0 +1,40 @@
+{
+  "name": "@brajesh31-dev/rainprint-press-ui",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "description": "Original linocut instruments for small print studios.",
+  "exports": {
+    ".": "./rainprint-press-ui.js",
+    "./registration": "./registration/registration.js",
+    "./bleed-guide": "./bleed-guide/bleed-guide.js",
+    "./edition-count": "./edition-count/edition-count.js"
+  },
+  "files": [
+    "rainprint-press-ui.js",
+    "registration/registration.js",
+    "bleed-guide/bleed-guide.js",
+    "edition-count/edition-count.js",
+    "LICENSE",
+    "NOTICE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test tests/package.test.mjs",
+    "test:browser": "node tests/chromium.mjs",
+    "build": "node tools/build.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/rainprint-press-ui.git"
+  },
+  "homepage": "https://brajesh31-dev.github.io/rainprint-press-ui/",
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "playwright": "1.66.0"
+  },
+  "sideEffects": true
+}
