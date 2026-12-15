@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/rainprint-press-ui-bleed-guide",
+  "version": "1.0.0",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "description": "Paper margins by Rainprint Press UI",
+  "exports": "./bleed-guide.js",
+  "files": [
+    "bleed-guide.js",
+    "LICENSE",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/rainprint-press-ui.git"
+  },
+  "sideEffects": true
+}
