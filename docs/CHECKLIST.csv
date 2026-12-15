@@ -1,0 +1,632 @@
+List,Row,Requested item,Disposition,Evidence path,Rationale
+Master,1,README.md,Improve,README.md,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,2,LICENSE,Keep,LICENSE,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,3,SECURITY.md,Keep,SECURITY.md,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,4,CONTRIBUTING.md,Improve,CONTRIBUTING.md,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,5,CODE_OF_CONDUCT.md,Add,CODE_OF_CONDUCT.md,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,6,CHANGELOG.md,Keep,CHANGELOG.md,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,7,SUPPORT.md,Add,SUPPORT.md,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,8,ROADMAP.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,9,AUTHORS.md,Not applicable,,"Retain the verified author, license, and actual original art notices without inventing a second ownership role."
+Master,10,CONTRIBUTORS.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,11,MAINTAINERS.md,Not applicable,,"Retain the verified author, license, and actual original art notices without inventing a second ownership role."
+Master,12,GOVERNANCE.md,Not applicable,,"Retain the verified author, license, and actual original art notices without inventing a second ownership role."
+Master,13,CREDITS.md,Not applicable,,"Retain the verified author, license, and actual original art notices without inventing a second ownership role."
+Master,14,NOTICE,Keep,NOTICE,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,15,THIRD_PARTY_NOTICES.md,Not applicable,,"Retain the verified author, license, and actual original art notices without inventing a second ownership role."
+Master,16,CITATION.cff,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,17,ACCESSIBILITY.md,Keep,ACCESSIBILITY.md,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,18,PRIVACY.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,19,DISCLAIMER.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,20,COMPATIBILITY.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,21,VERSION,Keep,package.json,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,22,INSTALL.md,Improve,README.md,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,23,QUICKSTART.md,Improve,README.md,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,24,.gitignore,Keep,.gitignore,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,25,.gitattributes,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,26,.editorconfig,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,27,.env.example,Not applicable,,"The static print instruments keep only local component state; there is no backend, account, stored print history, equipment connection or external infrastructure."
+Master,28,.env.test.example,Not applicable,,"The static print instruments keep only local component state; there is no backend, account, stored print history, equipment connection or external infrastructure."
+Master,29,.prettierrc.json,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,30,.prettierignore,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,31,eslint.config.js,Not applicable,,"No extra formatter, bundler, framework or service; existing package and browser checks are the defined development path."
+Master,32,tsconfig.json,Not applicable,,"No extra formatter, bundler, framework or service; existing package and browser checks are the defined development path."
+Master,33,tsconfig.build.json,Not applicable,,"No extra formatter, bundler, framework or service; existing package and browser checks are the defined development path."
+Master,34,jsconfig.json,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,35,.markdownlint.json,Not applicable,,"No extra formatter, bundler, framework or service; existing package and browser checks are the defined development path."
+Master,36,.yamllint.yml,Not applicable,,"No extra formatter, bundler, framework or service; existing package and browser checks are the defined development path."
+Master,37,.stylelintrc.json,Not applicable,,"No extra formatter, bundler, framework or service; existing package and browser checks are the defined development path."
+Master,38,commitlint.config.js,Not applicable,,"No extra formatter, bundler, framework or service; existing package and browser checks are the defined development path."
+Master,39,.lintstagedrc.json,Not applicable,,"No extra formatter, bundler, framework or service; existing package and browser checks are the defined development path."
+Master,40,.npmrc,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,41,.npmignore,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,42,.nvmrc,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,43,.node-version,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,44,.python-version,Not applicable,,The registration and printing geometry are deterministic browser behavior rather than a training pipeline or research dataset.
+Master,45,.dockerignore,Not applicable,,"The static print instruments keep only local component state; there is no backend, account, stored print history, equipment connection or external infrastructure."
+Master,46,.mailmap,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,47,.pre-commit-config.yaml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,48,.vscode/settings.json,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,49,.vscode/extensions.json,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,50,.vscode/launch.json,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,51,.vscode/tasks.json,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,52,.github/CODEOWNERS,Not applicable,,"The existing studio issue form, private reporting and pull request guidance cover this scope without a second triage channel."
+Master,53,.github/FUNDING.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,54,.github/dependabot.yml,Keep,.github/dependabot.yml,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,55,.github/renovate.json,Not applicable,,"No extra formatter, bundler, framework or service; existing package and browser checks are the defined development path."
+Master,56,.github/PULL_REQUEST_TEMPLATE.md,Add,.github/pull_request_template.md,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,57,.github/ISSUE_TEMPLATE/config.yml,Not applicable,,"The existing studio issue form, private reporting and pull request guidance cover this scope without a second triage channel."
+Master,58,.github/ISSUE_TEMPLATE/bug_report.yml,Keep,.github/ISSUE_TEMPLATE/studio.md,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,59,.github/ISSUE_TEMPLATE/feature_request.yml,Not applicable,,"The existing studio issue form, private reporting and pull request guidance cover this scope without a second triage channel."
+Master,60,.github/ISSUE_TEMPLATE/documentation.yml,Not applicable,,"The existing studio issue form, private reporting and pull request guidance cover this scope without a second triage channel."
+Master,61,.github/ISSUE_TEMPLATE/performance.yml,Not applicable,,"The existing studio issue form, private reporting and pull request guidance cover this scope without a second triage channel."
+Master,62,.github/ISSUE_TEMPLATE/accessibility.yml,Keep,.github/ISSUE_TEMPLATE/studio.md,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,63,.github/ISSUE_TEMPLATE/question.yml,Not applicable,,"The existing studio issue form, private reporting and pull request guidance cover this scope without a second triage channel."
+Master,64,.github/ISSUE_TEMPLATE/enhancement.yml,Not applicable,,"The existing studio issue form, private reporting and pull request guidance cover this scope without a second triage channel."
+Master,65,.github/labeler.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,66,.github/release.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,67,.github/labels.yml,Not applicable,,"The existing studio issue form, private reporting and pull request guidance cover this scope without a second triage channel."
+Master,68,.github/copilot-instructions.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,69,.github/DISCUSSION_TEMPLATE/ideas.yml,Not applicable,,"The existing studio issue form, private reporting and pull request guidance cover this scope without a second triage channel."
+Master,70,.github/DISCUSSION_TEMPLATE/q-and-a.yml,Not applicable,,"The existing studio issue form, private reporting and pull request guidance cover this scope without a second triage channel."
+Master,71,docs/README.md,Improve,README.md,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,72,docs/OVERVIEW.md,Improve,README.md,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,73,docs/FEATURES.md,Improve,README.md,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,74,docs/GETTING_STARTED.md,Improve,README.md,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,75,docs/INSTALLATION.md,Improve,README.md,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,76,docs/QUICK_START.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,77,docs/USAGE.md,Keep,docs/API.md,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,78,docs/CONFIGURATION.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,79,docs/REQUIREMENTS.md,Keep,docs/VERIFICATION.md,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,80,docs/FAQ.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,81,docs/TROUBLESHOOTING.md,Add,SUPPORT.md,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,82,docs/GLOSSARY.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,83,docs/LIMITATIONS.md,Improve,docs/ARCHITECTURE.md,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,84,docs/KNOWN_ISSUES.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,85,docs/COMPATIBILITY.md,Keep,ACCESSIBILITY.md,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,86,docs/architecture/ARCHITECTURE.md,Improve,docs/ARCHITECTURE.md,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,87,docs/architecture/SYSTEM_DESIGN.md,Improve,docs/ARCHITECTURE.md,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,88,docs/architecture/PROJECT_STRUCTURE.md,Improve,docs/ARCHITECTURE.md,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,89,docs/architecture/DATA_FLOW.md,Improve,docs/ARCHITECTURE.md,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,90,docs/architecture/COMPONENT_DIAGRAM.md,Improve,docs/ARCHITECTURE.md,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,91,docs/architecture/SEQUENCE_DIAGRAMS.md,Improve,docs/ARCHITECTURE.md,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,92,docs/architecture/DESIGN_PATTERNS.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,93,docs/architecture/TECHNOLOGY_STACK.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,94,docs/architecture/DEPENDENCIES.md,Improve,docs/ARCHITECTURE.md,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,95,docs/architecture/DATABASE_SCHEMA.md,Not applicable,,"The static print instruments keep only local component state; there is no backend, account, stored print history, equipment connection or external infrastructure."
+Master,96,docs/architecture/STATE_MANAGEMENT.md,Improve,docs/ARCHITECTURE.md,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,97,docs/architecture/INTEGRATIONS.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,98,docs/architecture/SCALABILITY.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,99,docs/architecture/TRADE_OFFS.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,100,docs/adr/README.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,101,docs/adr/0001-initial-architecture.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,102,docs/adr/template.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,103,docs/development/DEVELOPMENT.md,Improve,CONTRIBUTING.md,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,104,docs/development/LOCAL_SETUP.md,Improve,CONTRIBUTING.md,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,105,docs/development/CODING_STANDARDS.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,106,docs/development/STYLE_GUIDE.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,107,docs/development/BRANCHING_STRATEGY.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,108,docs/development/COMMIT_CONVENTIONS.md,Improve,CONTRIBUTING.md,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,109,docs/development/BUILD_PROCESS.md,Improve,tools/build.mjs,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,110,docs/development/DEBUGGING.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,111,docs/development/ENVIRONMENT_VARIABLES.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,112,docs/development/DEPENDENCY_MANAGEMENT.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,113,docs/development/CODE_REVIEW.md,Improve,CONTRIBUTING.md,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,114,docs/development/WORKFLOWS.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,115,docs/development/AUTOMATION.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,116,docs/development/MAINTENANCE.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,117,docs/development/EXTENDING_THE_PROJECT.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,118,docs/api/README.md,Keep,docs/API.md,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,119,docs/api/API_REFERENCE.md,Keep,docs/API.md,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,120,docs/api/ENDPOINTS.md,Not applicable,,"The static print instruments keep only local component state; there is no backend, account, stored print history, equipment connection or external infrastructure."
+Master,121,docs/api/AUTHENTICATION.md,Not applicable,,"The static print instruments keep only local component state; there is no backend, account, stored print history, equipment connection or external infrastructure."
+Master,122,docs/api/AUTHORIZATION.md,Not applicable,,"Retain the verified author, license, and actual original art notices without inventing a second ownership role."
+Master,123,docs/api/ERROR_CODES.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,124,docs/api/RATE_LIMITS.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,125,docs/api/REQUEST_EXAMPLES.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,126,docs/api/RESPONSE_EXAMPLES.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,127,docs/api/WEBHOOKS.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,128,docs/api/VERSIONING.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,129,docs/api/SDK.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,130,docs/api/openapi.yaml,Not applicable,,"The static print instruments keep only local component state; there is no backend, account, stored print history, equipment connection or external infrastructure."
+Master,131,docs/design/DESIGN_SYSTEM.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,132,docs/design/COMPONENTS.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,133,docs/design/DESIGN_TOKENS.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,134,docs/design/COLOR_PALETTE.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,135,docs/design/TYPOGRAPHY.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,136,docs/design/SPACING.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,137,docs/design/ANIMATIONS.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,138,docs/design/THEMING.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,139,docs/design/RESPONSIVE_DESIGN.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,140,docs/design/ACCESSIBILITY.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,141,docs/design/KEYBOARD_NAVIGATION.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,142,docs/design/BROWSER_SUPPORT.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,143,docs/design/ICONOGRAPHY.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,144,docs/design/BRAND_GUIDELINES.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,145,docs/design/COMPONENT_USAGE.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,146,docs/design/CUSTOMIZATION.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,147,docs/design/USER_EXPERIENCE.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,148,docs/security/SECURITY_ARCHITECTURE.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,149,docs/security/THREAT_MODEL.md,Not applicable,,The registration and printing geometry are deterministic browser behavior rather than a training pipeline or research dataset.
+Master,150,docs/security/VULNERABILITY_REPORTING.md,Keep,SECURITY.md,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,151,docs/security/SECURITY_CHECKLIST.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,152,docs/security/SECURITY_HARDENING.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,153,docs/security/SECRET_MANAGEMENT.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,154,docs/security/DATA_PROTECTION.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,155,docs/security/INCIDENT_RESPONSE.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,156,docs/security/SECURITY_TESTING.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,157,docs/security/DEPENDENCY_SECURITY.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,158,docs/security/SUPPLY_CHAIN_SECURITY.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,159,docs/security/PERMISSIONS.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,160,docs/security/SECURITY_ADVISORIES.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,161,docs/legal/LICENSE_POLICY.md,Not applicable,,"Retain the verified author, license, and actual original art notices without inventing a second ownership role."
+Master,162,docs/legal/COMPLIANCE.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,163,.github/codeql/codeql-config.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,164,.gitleaks.toml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,165,.trivyignore,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,166,.semgrep.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,167,.osv-scanner.toml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,168,sbom.spdx.json,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,169,sbom.cyclonedx.json,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,170,public/.well-known/security.txt,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,171,tests/unit/,Keep,tests/package.test.mjs,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,172,tests/integration/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,173,tests/e2e/,Keep,tests/chromium.mjs,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,174,tests/component/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,175,tests/api/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,176,tests/security/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,177,tests/performance/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,178,tests/accessibility/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,179,tests/visual/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,180,tests/regression/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,181,tests/smoke/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,182,tests/sanity/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,183,tests/compatibility/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,184,tests/responsive/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,185,tests/load/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,186,tests/stress/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,187,tests/contract/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,188,tests/property/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,189,tests/mutation/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,190,tests/fuzz/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,191,tests/snapshot/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,192,tests/fixtures/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,193,tests/mocks/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,194,tests/helpers/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,195,tests/benchmarks/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,196,tests/installation/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,197,tests/package/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,198,tests/deployment/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,199,tests/README.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,200,tests/setup.ts,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,201,tests/global-setup.ts,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,202,tests/global-teardown.ts,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,203,vitest.config.ts,Not applicable,,"No extra formatter, bundler, framework or service; existing package and browser checks are the defined development path."
+Master,204,jest.config.js,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,205,playwright.config.ts,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,206,cypress.config.ts,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,207,pytest.ini,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,208,tox.ini,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,209,.coveragerc,Not applicable,,"No extra formatter, bundler, framework or service; existing package and browser checks are the defined development path."
+Master,210,codecov.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,211,stryker.config.json,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,212,.lighthouserc.json,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,213,tests/load/k6.config.js,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,214,tests/load/artillery.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,215,sonar-project.properties,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,216,docs/testing/TESTING.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,217,docs/testing/TEST_STRATEGY.md,Keep,docs/VERIFICATION.md,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,218,docs/testing/TEST_PLAN.md,Keep,docs/VERIFICATION.md,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,219,docs/testing/TEST_CASES.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,220,docs/testing/TEST_COVERAGE.md,Not applicable,,"No extra formatter, bundler, framework or service; existing package and browser checks are the defined development path."
+Master,221,docs/testing/QUALITY_ASSURANCE.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,222,docs/testing/BROWSER_TESTING.md,Keep,docs/VERIFICATION.md,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,223,docs/testing/PERFORMANCE_TESTING.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,224,docs/testing/ACCESSIBILITY_TESTING.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,225,docs/testing/REGRESSION_TESTING.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,226,docs/testing/BENCHMARKS.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,227,docs/testing/ACCEPTANCE_CRITERIA.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,228,docs/testing/VERIFICATION.md,Keep,docs/VERIFICATION.md,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,229,ci.yml,Keep,.github/workflows/pages.yml,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,230,cd.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,231,build.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,232,lint.yml,Not applicable,,"No extra formatter, bundler, framework or service; existing package and browser checks are the defined development path."
+Master,233,format.yml,Not applicable,,"No extra formatter, bundler, framework or service; existing package and browser checks are the defined development path."
+Master,234,typecheck.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,235,unit-tests.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,236,integration-tests.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,237,e2e-tests.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,238,browser-tests.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,239,coverage.yml,Not applicable,,"No extra formatter, bundler, framework or service; existing package and browser checks are the defined development path."
+Master,240,accessibility.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,241,visual-regression.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,242,performance.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,243,lighthouse.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,244,benchmark.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,245,codeql.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,246,security.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,247,dependency-review.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,248,secret-scanning.yml,Keep,.github/workflows/content-security.yml,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,249,vulnerability-scan.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,250,license-check.yml,Not applicable,,"Retain the verified author, license, and actual original art notices without inventing a second ownership role."
+Master,251,sbom.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,252,release.yml,Keep,.github/workflows/release.yml,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,253,release-drafter.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,254,publish-npm.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,255,publish-pypi.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,256,publish-jsr.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,257,publish-docker.yml,Not applicable,,"The static print instruments keep only local component state; there is no backend, account, stored print history, equipment connection or external infrastructure."
+Master,258,publish-github-packages.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,259,deploy-pages.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,260,deploy-production.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,261,deploy-preview.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,262,docs.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,263,storybook.yml,Not applicable,,"No extra formatter, bundler, framework or service; existing package and browser checks are the defined development path."
+Master,264,link-check.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,265,markdown-check.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,266,spellcheck.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,267,pr-validation.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,268,labeler.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,269,stale.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,270,auto-merge.yml,Not applicable,,"The existing studio issue form, private reporting and pull request guidance cover this scope without a second triage channel."
+Master,271,cleanup.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,272,health-check.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,273,package-validation.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,274,cross-platform.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,275,provenance.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,276,rollback.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,277,scheduled-audit.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,278,post-deployment-tests.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,279,package.json,Keep,package.json,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,280,package-lock.json,Keep,package-lock.json,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,281,pnpm-lock.yaml,Not applicable,,"Only native browser modules, npm, and GitHub Pages are supported; no separate native or alternate toolchain is maintained."
+Master,282,yarn.lock,Not applicable,,"Only native browser modules, npm, and GitHub Pages are supported; no separate native or alternate toolchain is maintained."
+Master,283,bun.lock,Not applicable,,"Only native browser modules, npm, and GitHub Pages are supported; no separate native or alternate toolchain is maintained."
+Master,284,pnpm-workspace.yaml,Not applicable,,"Only native browser modules, npm, and GitHub Pages are supported; no separate native or alternate toolchain is maintained."
+Master,285,vite.config.ts,Not applicable,,"No extra formatter, bundler, framework or service; existing package and browser checks are the defined development path."
+Master,286,webpack.config.js,Not applicable,,"No extra formatter, bundler, framework or service; existing package and browser checks are the defined development path."
+Master,287,rollup.config.js,Not applicable,,"No extra formatter, bundler, framework or service; existing package and browser checks are the defined development path."
+Master,288,tsup.config.ts,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,289,babel.config.js,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,290,postcss.config.js,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,291,tailwind.config.js,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,292,next.config.js,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,293,astro.config.mjs,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,294,turbo.json,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,295,nx.json,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,296,Makefile,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,297,pyproject.toml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,298,requirements.txt,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,299,requirements-dev.txt,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,300,uv.lock,Not applicable,,The registration and printing geometry are deterministic browser behavior rather than a training pipeline or research dataset.
+Master,301,Cargo.toml,Not applicable,,"Only native browser modules, npm, and GitHub Pages are supported; no separate native or alternate toolchain is maintained."
+Master,302,Cargo.lock,Not applicable,,"Only native browser modules, npm, and GitHub Pages are supported; no separate native or alternate toolchain is maintained."
+Master,303,go.mod,Not applicable,,"Only native browser modules, npm, and GitHub Pages are supported; no separate native or alternate toolchain is maintained."
+Master,304,go.sum,Not applicable,,"Only native browser modules, npm, and GitHub Pages are supported; no separate native or alternate toolchain is maintained."
+Master,305,pom.xml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,306,build.gradle,Not applicable,,"Only native browser modules, npm, and GitHub Pages are supported; no separate native or alternate toolchain is maintained."
+Master,307,jsr.json,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,308,deno.json,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,309,RELEASING.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,310,MIGRATION.md,Not applicable,,"The static print instruments keep only local component state; there is no backend, account, stored print history, equipment connection or external infrastructure."
+Master,311,UPGRADING.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,312,DEPRECATION.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,313,docs/releases/RELEASE_PROCESS.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,314,docs/releases/RELEASE_CHECKLIST.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,315,docs/releases/VERSIONING.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,316,docs/releases/DISTRIBUTION.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,317,docs/releases/PUBLISHING_NPM.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,318,docs/releases/PUBLISHING_PYPI.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,319,docs/releases/PUBLISHING_JSR.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,320,docs/releases/PUBLISHING_DOCKER.md,Not applicable,,"The static print instruments keep only local component state; there is no backend, account, stored print history, equipment connection or external infrastructure."
+Master,321,docs/releases/GITHUB_RELEASES.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,322,docs/releases/ROLLBACK.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,323,docs/releases/BACKWARD_COMPATIBILITY.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,324,.changeset/config.json,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,325,.changeset/README.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,326,.releaserc.json,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,327,release-please-config.json,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,328,.release-please-manifest.json,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,329,.github/release-drafter.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,330,.goreleaser.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,331,docs/releases/ARTIFACT_SIGNING.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,332,docs/releases/PROVENANCE.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,333,Dockerfile,Not applicable,,"The static print instruments keep only local component state; there is no backend, account, stored print history, equipment connection or external infrastructure."
+Master,334,Dockerfile.dev,Not applicable,,"The static print instruments keep only local component state; there is no backend, account, stored print history, equipment connection or external infrastructure."
+Master,335,compose.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,336,compose.prod.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,337,vercel.json,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,338,netlify.toml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,339,render.yaml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,340,railway.toml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,341,fly.toml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,342,wrangler.toml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,343,nginx.conf,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,344,Caddyfile,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,345,Procfile,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,346,public/CNAME,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,347,public/.nojekyll,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,348,.devcontainer/devcontainer.json,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,349,.devcontainer/Dockerfile,Not applicable,,"The static print instruments keep only local component state; there is no backend, account, stored print history, equipment connection or external infrastructure."
+Master,350,infra/terraform/main.tf,Not applicable,,"The static print instruments keep only local component state; there is no backend, account, stored print history, equipment connection or external infrastructure."
+Master,351,infra/terraform/variables.tf,Not applicable,,"The static print instruments keep only local component state; there is no backend, account, stored print history, equipment connection or external infrastructure."
+Master,352,infra/terraform/outputs.tf,Not applicable,,"The static print instruments keep only local component state; there is no backend, account, stored print history, equipment connection or external infrastructure."
+Master,353,infra/kubernetes/deployment.yaml,Not applicable,,"The static print instruments keep only local component state; there is no backend, account, stored print history, equipment connection or external infrastructure."
+Master,354,infra/kubernetes/service.yaml,Not applicable,,"The static print instruments keep only local component state; there is no backend, account, stored print history, equipment connection or external infrastructure."
+Master,355,infra/kubernetes/ingress.yaml,Not applicable,,"The static print instruments keep only local component state; there is no backend, account, stored print history, equipment connection or external infrastructure."
+Master,356,infra/kubernetes/configmap.yaml,Not applicable,,"The static print instruments keep only local component state; there is no backend, account, stored print history, equipment connection or external infrastructure."
+Master,357,infra/helm/Chart.yaml,Not applicable,,"The static print instruments keep only local component state; there is no backend, account, stored print history, equipment connection or external infrastructure."
+Master,358,infra/helm/values.yaml,Not applicable,,"The static print instruments keep only local component state; there is no backend, account, stored print history, equipment connection or external infrastructure."
+Master,359,docs/deployment/DEPLOYMENT.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,360,docs/deployment/GITHUB_PAGES.md,Improve,README.md,This Rainprint file covers the maintained purpose without adding a duplicate.
+Master,361,docs/deployment/DOCKER.md,Not applicable,,"The static print instruments keep only local component state; there is no backend, account, stored print history, equipment connection or external infrastructure."
+Master,362,docs/deployment/CLOUD_DEPLOYMENT.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,363,docs/deployment/PRODUCTION_SETUP.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,364,docs/deployment/CI_CD.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,365,docs/deployment/DISASTER_RECOVERY.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,366,docs/deployment/BACKUP_RESTORE.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,367,docs/deployment/MONITORING.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,368,docs/deployment/HEALTH_CHECKS.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,369,public/robots.txt,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,370,public/sitemap.xml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,371,public/manifest.webmanifest,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,372,public/favicon.ico,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,373,public/favicon.svg,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,374,public/apple-touch-icon.png,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,375,public/og-image.png,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,376,public/twitter-card.png,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,377,public/404.html,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,378,public/llms.txt,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,379,public/llms-full.txt,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,380,public/humans.txt,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,381,public/.well-known/assetlinks.json,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,382,assets/branding/logo.svg,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,383,assets/branding/logo-dark.svg,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,384,assets/branding/logo-light.svg,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,385,assets/branding/banner.png,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,386,assets/branding/social-preview.png,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,387,assets/branding/brand-kit.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,388,docs/marketing/SEO.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,389,docs/marketing/KEYWORDS.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,390,docs/marketing/PROJECT_DESCRIPTION.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,391,docs/marketing/ANNOUNCEMENT.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,392,docs/marketing/SHOWCASE.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,393,docs/marketing/PRESS_KIT.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,394,scripts/README.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,395,scripts/setup.sh,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,396,scripts/setup.ps1,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,397,scripts/bootstrap.mjs,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,398,scripts/build.mjs,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,399,scripts/test.mjs,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,400,scripts/lint.mjs,Not applicable,,"No extra formatter, bundler, framework or service; existing package and browser checks are the defined development path."
+Master,401,scripts/format.mjs,Not applicable,,"No extra formatter, bundler, framework or service; existing package and browser checks are the defined development path."
+Master,402,scripts/clean.mjs,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,403,scripts/validate.mjs,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,404,scripts/release.mjs,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,405,scripts/publish.mjs,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,406,scripts/deploy.mjs,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,407,scripts/rollback.mjs,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,408,scripts/generate-docs.mjs,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,409,scripts/generate-changelog.mjs,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,410,scripts/generate-sitemap.mjs,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,411,scripts/generate-sbom.mjs,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,412,scripts/check-links.mjs,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,413,scripts/check-dependencies.mjs,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,414,scripts/check-licenses.mjs,Not applicable,,"Retain the verified author, license, and actual original art notices without inventing a second ownership role."
+Master,415,scripts/check-accessibility.mjs,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,416,scripts/check-performance.mjs,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,417,scripts/verify-build.mjs,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,418,scripts/verify-package.mjs,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,419,scripts/verify-deployment.mjs,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,420,scripts/verify-repository.mjs,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,421,scripts/health-check.mjs,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,422,scripts/backup.mjs,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,423,scripts/restore.mjs,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,424,scripts/update-metadata.mjs,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,425,scripts/benchmark.mjs,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,426,examples/README.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,427,examples/basic/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,428,examples/advanced/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,429,examples/react/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,430,examples/vue/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,431,examples/angular/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,432,examples/svelte/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,433,examples/nextjs/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,434,examples/vanilla-js/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,435,examples/typescript/,Not applicable,,"No extra formatter, bundler, framework or service; existing package and browser checks are the defined development path."
+Master,436,examples/custom-theme/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,437,examples/integrations/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,438,examples/full-application/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,439,playground/README.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,440,playground/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,441,demo/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,442,showcase/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,443,.storybook/main.ts,Not applicable,,"No extra formatter, bundler, framework or service; existing package and browser checks are the defined development path."
+Master,444,.storybook/preview.ts,Not applicable,,"No extra formatter, bundler, framework or service; existing package and browser checks are the defined development path."
+Master,445,.storybook/manager.ts,Not applicable,,"No extra formatter, bundler, framework or service; existing package and browser checks are the defined development path."
+Master,446,stories/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,447,templates/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,448,starter-kits/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,449,docs/performance/PERFORMANCE.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,450,docs/performance/OPTIMIZATION.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,451,docs/performance/BUNDLE_SIZE.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,452,docs/performance/MEMORY_USAGE.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,453,docs/performance/CACHING.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,454,docs/performance/CORE_WEB_VITALS.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,455,docs/performance/PERFORMANCE_BUDGET.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,456,docs/operations/OBSERVABILITY.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,457,docs/operations/LOGGING.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,458,docs/operations/ALERTING.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,459,docs/operations/ERROR_HANDLING.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,460,docs/operations/SERVICE_LEVEL_OBJECTIVES.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,461,docs/operations/RUNBOOK.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,462,monitoring/prometheus.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,463,monitoring/alertmanager.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,464,monitoring/grafana/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,465,monitoring/opentelemetry.yaml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,466,size-limit.config.js,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,467,bundlesize.config.json,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,468,benchmarks/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,469,performance-budget.json,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,470,reports/README.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,471,reports/CODE_AUDIT.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,472,reports/SECURITY_AUDIT.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,473,reports/DEPENDENCY_AUDIT.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,474,reports/LICENSE_AUDIT.md,Not applicable,,"Retain the verified author, license, and actual original art notices without inventing a second ownership role."
+Master,475,reports/ACCESSIBILITY_AUDIT.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,476,reports/PERFORMANCE_AUDIT.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,477,reports/BROWSER_AUDIT.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,478,reports/RESPONSIVE_AUDIT.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,479,reports/SEO_AUDIT.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,480,reports/TEST_REPORT.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,481,reports/COVERAGE_REPORT.md,Not applicable,,"No extra formatter, bundler, framework or service; existing package and browser checks are the defined development path."
+Master,482,reports/BUILD_REPORT.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,483,reports/DEPLOYMENT_REPORT.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,484,reports/PACKAGE_VALIDATION.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,485,reports/COMPATIBILITY_REPORT.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,486,reports/RELEASE_VERIFICATION.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,487,reports/REPOSITORY_HEALTH.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,488,reports/FINAL_VERIFICATION.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,489,reports/QUALITY_SCORECARD.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,490,docs/community/COMMUNITY.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,491,docs/community/CONTRIBUTOR_GUIDE.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,492,docs/community/MAINTAINER_GUIDE.md,Not applicable,,"Retain the verified author, license, and actual original art notices without inventing a second ownership role."
+Master,493,docs/community/FEATURE_PROPOSALS.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,494,docs/community/DECISION_PROCESS.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,495,docs/project/PROJECT_PLAN.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,496,docs/project/MILESTONES.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,497,docs/project/REQUIREMENTS.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,498,docs/project/RISK_REGISTER.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,499,docs/project/TECHNICAL_DEBT.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,500,docs/project/FUTURE_ENHANCEMENTS.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,501,docs/project/SUCCESS_CRITERIA.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,502,docs/project/PROJECT_STATUS.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,503,MODEL_CARD.md,Not applicable,,The registration and printing geometry are deterministic browser behavior rather than a training pipeline or research dataset.
+Master,504,DATASET_CARD.md,Not applicable,,"The static print instruments keep only local component state; there is no backend, account, stored print history, equipment connection or external infrastructure."
+Master,505,docs/ml/METHODOLOGY.md,Not applicable,,The registration and printing geometry are deterministic browser behavior rather than a training pipeline or research dataset.
+Master,506,docs/ml/DATA_PREPROCESSING.md,Not applicable,,The registration and printing geometry are deterministic browser behavior rather than a training pipeline or research dataset.
+Master,507,docs/ml/FEATURE_ENGINEERING.md,Not applicable,,The registration and printing geometry are deterministic browser behavior rather than a training pipeline or research dataset.
+Master,508,docs/ml/MODEL_ARCHITECTURE.md,Not applicable,,The registration and printing geometry are deterministic browser behavior rather than a training pipeline or research dataset.
+Master,509,docs/ml/TRAINING.md,Not applicable,,The registration and printing geometry are deterministic browser behavior rather than a training pipeline or research dataset.
+Master,510,docs/ml/EVALUATION.md,Not applicable,,The registration and printing geometry are deterministic browser behavior rather than a training pipeline or research dataset.
+Master,511,docs/ml/REPRODUCIBILITY.md,Not applicable,,The registration and printing geometry are deterministic browser behavior rather than a training pipeline or research dataset.
+Master,512,docs/ml/EXPERIMENTS.md,Not applicable,,The registration and printing geometry are deterministic browser behavior rather than a training pipeline or research dataset.
+Master,513,docs/ml/ETHICAL_CONSIDERATIONS.md,Not applicable,,The registration and printing geometry are deterministic browser behavior rather than a training pipeline or research dataset.
+Master,514,docs/ml/MODEL_LIMITATIONS.md,Not applicable,,The registration and printing geometry are deterministic browser behavior rather than a training pipeline or research dataset.
+Master,515,docs/ml/INFERENCE.md,Not applicable,,The registration and printing geometry are deterministic browser behavior rather than a training pipeline or research dataset.
+Master,516,data/README.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,517,models/README.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,518,notebooks/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,519,experiments/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,520,configs/training.yaml,Not applicable,,The registration and printing geometry are deterministic browser behavior rather than a training pipeline or research dataset.
+Master,521,configs/inference.yaml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,522,dvc.yaml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,523,dvc.lock,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,524,params.yaml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Master,525,tests/ml/,Not applicable,,The registration and printing geometry are deterministic browser behavior rather than a training pipeline or research dataset.
+Supplement,1,docs/DESIGN_SYSTEM.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,2,docs/INTERACTION_SPEC.md,Improve,docs/ARCHITECTURE.md,This Rainprint file covers the maintained purpose without adding a duplicate.
+Supplement,3,docs/ASSET_PIPELINE.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,4,docs/BROWSER_SUPPORT.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,5,docs/PERFORMANCE.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,6,docs/BUNDLE_BUDGET.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,7,docs/ERROR_REFERENCE.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,8,docs/CONFIG_REFERENCE.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,9,docs/SCHEMA_EVOLUTION.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,10,docs/LOCALIZATION.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,11,docs/DATA_RETENTION.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,12,docs/BACKUP_RESTORE.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,13,docs/INCIDENT_RESPONSE.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,14,docs/RESPONSIBLE_USE.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,15,"docs/MODEL_CARD.md, docs/DATASET_CARD.md",Not applicable,,"The static print instruments keep only local component state; there is no backend, account, stored print history, equipment connection or external infrastructure."
+Supplement,16,docs/REPRODUCIBILITY.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,17,openapi.yaml,Not applicable,,"The static print instruments keep only local component state; there is no backend, account, stored print history, equipment connection or external infrastructure."
+Supplement,18,schemas/*.schema.json,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,19,custom-elements.json,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,20,*.d.ts,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,21,"registry.json, r/*.json",Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,22,components/<name>/README.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,23,man/ or shell completions,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,24,"SHA256SUMS, sbom.spdx.json",Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,25,"public/robots.txt, public/sitemap.xml",Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,26,"public/site.webmanifest, public icons",Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,27,.github/ISSUE_TEMPLATE/accessibility.yml,Keep,.github/ISSUE_TEMPLATE/studio.md,This Rainprint file covers the maintained purpose without adding a duplicate.
+Supplement,28,.github/ISSUE_TEMPLATE/performance.yml,Not applicable,,"The existing studio issue form, private reporting and pull request guidance cover this scope without a second triage channel."
+Supplement,29,.github/ISSUE_TEMPLATE/documentation.yml,Not applicable,,"The existing studio issue form, private reporting and pull request guidance cover this scope without a second triage channel."
+Supplement,30,.github/ISSUE_TEMPLATE/integration.yml,Not applicable,,"The existing studio issue form, private reporting and pull request guidance cover this scope without a second triage channel."
+Supplement,31,.github/release.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,32,.github/labels.yml,Not applicable,,"The existing studio issue form, private reporting and pull request guidance cover this scope without a second triage channel."
+Supplement,33,.github/workflows/accessibility.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,34,.github/workflows/browser-matrix.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,35,.github/workflows/visual-regression.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,36,.github/workflows/package-smoke.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,37,.github/workflows/artifact-verification.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,38,.github/workflows/preview.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,39,.github/workflows/live-smoke.yml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,40,AGENTS.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,41,PROJECT_HANDOFF.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,42,.devcontainer/devcontainer.json,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,43,scripts/check.sh or scripts/check.py,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,44,"tests/fixtures/, tests/golden/",Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,45,"tests/contracts/, tests/migrations/",Not applicable,,"The static print instruments keep only local component state; there is no backend, account, stored print history, equipment connection or external infrastructure."
+Supplement,46,"benchmarks/, docs/BASELINES.md",Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,47,.node-version or .nvmrc,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,48,.python-version,Not applicable,,The registration and printing geometry are deterministic browser behavior rather than a training pipeline or research dataset.
+Supplement,49,engines / packageManager in package.json,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,50,pnpm-workspace.yaml or npm workspaces,Not applicable,,"Only native browser modules, npm, and GitHub Pages are supported; no separate native or alternate toolchain is maintained."
+Supplement,51,.changeset/config.json,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,52,.npmignore or files in package.json,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,53,py.typed,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,54,MANIFEST.in,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,55,constraints.txt,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,56,config/defaults.example.toml,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,57,.dockerignore,Not applicable,,"The static print instruments keep only local component state; there is no backend, account, stored print history, equipment connection or external infrastructure."
+Supplement,58,docs/ENVIRONMENT_MATRIX.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,59,docs/DISTRIBUTION.md,Improve,README.md,This Rainprint file covers the maintained purpose without adding a duplicate.
+Supplement,60,docs/VERSIONING.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,61,docs/RELEASE_CHECKLIST.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,62,docs/ROLLBACK.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,63,docs/DEPRECATIONS.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,64,docs/VERIFICATION.md,Keep,docs/VERIFICATION.md,This Rainprint file covers the maintained purpose without adding a duplicate.
+Supplement,65,scripts/check-release-assets.py,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,66,scripts/check-links.mjs,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,67,scripts/check-package-exports.mjs,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,68,scripts/check-doc-examples.py,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,69,scripts/verify-live.mjs,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,70,docs/RELEASE_DOWNLOADS.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,71,docs/SECRETS_MANAGEMENT.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,72,docs/PERMISSION_MATRIX.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,73,docs/NETWORK_BOUNDARIES.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,74,docs/LOGGING.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,75,docs/SECURITY_DECISIONS.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,76,docs/DEPENDENCY_POLICY.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,77,docs/SECURITY_EXCEPTIONS.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,78,docs/DATA_INVENTORY.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,79,docs/ABUSE_REPORTING.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,80,docs/SERVICE_DEPENDENCIES.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,81,docs/MONITORING.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,82,docs/runbooks/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,83,public/.well-known/security.txt,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,84,.gitleaks.toml or equivalent scanner config,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,85,docs/KEYBOARD_SHORTCUTS.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,86,docs/EMPTY_ERROR_LOADING_STATES.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,87,docs/CONTENT_GUIDELINES.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,88,docs/ASSET_ALT_TEXT.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,89,docs/REDUCED_MOTION.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,90,docs/INTERACTION_GALLERY.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,91,playwright.config.ts or equivalent,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,92,tests/a11y/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,93,tests/visual/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,94,tests/packaging/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,95,tests/offline/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,96,tests/fixtures/README.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,97,migrations/ and migrations/README.md,Not applicable,,"The static print instruments keep only local component state; there is no backend, account, stored print history, equipment connection or external infrastructure."
+Supplement,98,examples/minimal/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,99,examples/integration/,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,100,docs/EXPORT_FORMATS.md,Not applicable,,"No extra formatter, bundler, framework or service; existing package and browser checks are the defined development path."
+Supplement,101,docs/REPLICATION_PACKAGE.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,102,data/README.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,103,models/README.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,104,docs/RESOURCE_REQUIREMENTS.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,105,docs/DESIGN_PROVENANCE.md,Not applicable,,No distinct purpose in the static three-instrument print studio; avoid filler and claims of untested support.
+Supplement,106,docs/PUBLICATION_STATUS.md,Improve,README.md,This Rainprint file covers the maintained purpose without adding a duplicate.
