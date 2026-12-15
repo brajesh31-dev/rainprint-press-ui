@@ -15,5 +15,8 @@
     "type": "git",
     "url": "git+https://github.com/brajesh31-dev/rainprint-press-ui.git"
   },
-  "sideEffects": true
+  "sideEffects": true,
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
 }
