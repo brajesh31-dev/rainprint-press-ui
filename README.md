@@ -1,5 +1,7 @@
 # Rainprint Press UI
 
+[![Pages workflow](https://github.com/brajesh31-dev/rainprint-press-ui/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/brajesh31-dev/rainprint-press-ui/actions/workflows/pages.yml) · [MIT](LICENSE)
+
 ![Original rain and water linocut](docs/hero.svg)
 
 Three working instruments for browser-based print studios: align two impressions, check the sheet around a trim area, and log accepted and spoiled prints.
@@ -7,10 +9,11 @@ Three working instruments for browser-based print studios: align two impressions
 - [Try it locally](#try-it-locally)
 - [Install only the part you need](#install-only-the-part-you-need)
 - [Integration and release status](#integration-and-release-status)
+- [Support](SUPPORT.md) · [Contributing](CONTRIBUTING.md) · [Project checklist](docs/CHECKLIST.csv)
 
 ## Try it locally
 
-Run `python3 -m http.server 8000` from this checkout, then open `http://localhost:8000/`. All three tools are usable in the gallery and in isolated demos. No browser downloads, CDN or build step are required for the source gallery.
+[Open the live gallery](https://brajesh31-dev.github.io/rainprint-press-ui/). For local source, run `python3 -m http.server 8000` from this checkout, then open `http://localhost:8000/`. All three tools are usable in the gallery and in isolated demos. No browser downloads, CDN or build step are required for the source gallery.
 
 ## Install only the part you need
 
@@ -26,6 +29,19 @@ Run `npm pack ./registration`, `npm pack ./bleed-guide`, or `npm pack ./edition-
 
 Import once and add the component tag. Use [events and state](docs/API.md) to integrate; see [motion architecture](docs/ARCHITECTURE.md), [accessibility](ACCESSIBILITY.md), and [verification](docs/VERIFICATION.md) for details. These are studio utilities, not a color-managed proof or equipment controller.
 
-This checkout contains a local candidate. Local tarballs do not mean GitHub Packages or public npm are published. See the [hosted release requirements](RELEASE.md).
+| Channel | Verified v1.0.0 option |
+| --- | --- |
+| GitHub Pages | [Live gallery](https://brajesh31-dev.github.io/rainprint-press-ui/) and three standalone routes. The [revision marker](https://brajesh31-dev.github.io/rainprint-press-ui/version.json) identifies the live commit. |
+| GitHub Packages | The [umbrella and three independent packages](https://github.com/users/brajesh31-dev/packages?repo_name=rainprint-press-ui) are listed at `1.0.0`. |
+| GitHub Release | [v1.0.0](https://github.com/brajesh31-dev/rainprint-press-ui/releases/tag/v1.0.0) contains four tarballs, a source ZIP and `SHA256SUMS`. |
+| Public npm | Separate from GitHub Packages. This README does not claim a public npm publication. |
 
-[MIT license](LICENSE) · [Original art and code](NOTICE) · Brajesh Kumar.
+For a registry install, map `@brajesh31-dev:registry=https://npm.pkg.github.com` in the consuming app's `.npmrc`, and follow [GitHub's authentication instructions](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-npm-registry). Keep tokens private. For example:
+
+~~~sh
+npm install @brajesh31-dev/rainprint-press-ui-registration@1.0.0
+~~~
+
+Install the umbrella at the same version if you need all three instruments. To use an archive instead, verify the release's SHA-256 for your tarball and pass its local path to `npm install --ignore-scripts`. The existing [release requirements](RELEASE.md) distinguish local packaging, deployed demos and registry publication.
+
+[MIT license](LICENSE) · [Original art and code](NOTICE) · [Community conduct](CODE_OF_CONDUCT.md) · Brajesh Kumar.
