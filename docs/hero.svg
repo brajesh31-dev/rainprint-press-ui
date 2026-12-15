@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 410" role="img" aria-labelledby="title note">
+<title id="title">Rainprint Press UI</title><desc id="note">Two overlapping block prints on grainy paper, under dark green engraving and rusty orange rain.</desc>
+<defs><pattern id="grain" width="15" height="13" patternUnits="userSpaceOnUse"><path d="M1 1h4m6 4h3m-7 4h4m-10 3h3" stroke="#534325" stroke-opacity=".28" stroke-width=".5"/></pattern>
+<pattern id="rain" width="73" height="49" patternUnits="userSpaceOnUse"><path d="M10 3 3 24m52-2-7 20m-16 2-3 6" stroke="#a14630" fill="none" stroke-width="1.6"/><path d="M8 1 1 22m52-2-7 20m-16 2-3 6" stroke="#354238" fill="none" stroke-width="1.6"/></pattern>
+<g id="carve" fill="none" stroke-width="4"><path d="M0 0q61-19 125-3t142-9t133 3M0 19q61-18 124-2t144-10t132 2M0 38q61-18 124-2t144-10t132 2M0 57q61-18 124-2t144-10t132 2M0 78q61-18 124-2t144-10t132 2"/></g></defs>
+<path fill="#23382f" d="M0 0h1000v410H0Z"/><path fill="#14251f" d="M476 36l474 12 8 319-493 12z"/>
+<path fill="#ebd8ab" d="M463 27l477 10 9 321-493 12z"/><path fill="url(#grain)" d="M463 27l477 10 9 321-493 12z"/>
+<path fill="url(#rain)" d="M495 63h408v169H495z"/><use href="#carve" transform="translate(499 222)" stroke="#a14630"/><use href="#carve" transform="translate(495 218)" stroke="#354238"/>
+<path stroke="#594b36" d="M473 59h15m-7-8v16m438-8h14m-7-8v16M470 339h14m-7-8v16m448-8h14m-7-8v16"/>
+<text x="48" y="98" font-family="monospace" font-size="17" fill="#e5b48c" letter-spacing="4">LINOCUT / N°01</text>
+<text x="46" y="189" font-family="Georgia,serif" font-size="69" fill="#f3e6c5">Rainprint</text><text x="46" y="261" font-family="Georgia,serif" font-size="69" fill="#f3e6c5">Press UI</text>
+<text x="49" y="326" font-family="monospace" font-size="14" fill="#e5b48c" letter-spacing="2">REGISTER / RULE / COUNT</text></svg>
